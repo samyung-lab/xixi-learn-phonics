@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phonics /s/ Flashcards</title>
+<style>
+:root{--bg:#fffdf7;--fg:#222;--card:#fff;--line:#e3d9c4;--accent:#e4572e;--mute:#6b6557;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1b17;--fg:#f2ede2;--card:#2a2721;--line:#47412f;--accent:#ff8a65;--mute:#b5ad9a}}
+:root[data-theme="dark"]{--bg:#1d1b17;--fg:#f2ede2;--card:#2a2721;--line:#47412f;--accent:#ff8a65;--mute:#b5ad9a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI","Noto Sans TC",system-ui,sans-serif;padding:16px}
+h1{font-size:1.5rem;margin:0 0 4px}h2{margin:28px 0 10px;border-bottom:2px solid var(--accent);padding-bottom:4px}
+p.n{color:var(--mute);margin:0 0 8px;font-size:.9rem}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.c{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:10px;text-align:center;break-inside:avoid}
+.p{font-size:3.4rem;line-height:1.2}
+.c{cursor:pointer;position:relative;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .1s}
+.c.on{border-color:var(--accent);border-style:solid;transform:scale(1.03)}
+.k{position:absolute;top:6px;right:8px;font-size:1rem;opacity:.6}
+@media print{.k{display:none}}
+.w{font-size:1.9rem;font-weight:700;letter-spacing:.02em}.w b{color:var(--accent)}
+.z{font-size:1.1rem;margin-top:2px}
+.s{color:var(--mute);font-size:.85rem;margin-top:4px}
+.i{font-family:"Segoe UI","Noto Sans",sans-serif;margin-top:4px;font-size:1rem}
+@media print{body{padding:0}.g{grid-template-columns:repeat(3,1fr)}h2{break-after:avoid}.c{border-color:#999}:root{--bg:#fff;--fg:#000;--card:#fff;--accent:#d33;--mute:#444}}
+</style>
+</head>
+<body>
+<h1>Phonics /s/ Flashcards (British pronunciation)</h1>
+<p class="n">Tap any card to hear its British pronunciation. Red letters make the /s/ sound. You can also print it with Ctrl/Cmd+P (3 cards per row).</p>
+<div id="app"></div>
+<script>
+// word|emoji|中文|syllables (only if more than 1)|IPA (British)
+const D={"Initial Position":`safe|🦺|安全的||seɪf
+sag|📉|下垂||sæɡ
+sage|🌿|鼠尾草；智者||seɪdʒ
+said|💬|說（say 的過去式）||sed
+sail|⛵|航行||seɪl
+sake|🙏|緣故||seɪk
+sale|🏷️|特價||seɪl
+salt|🧂|鹽||sɔːlt
+same|👯|相同||seɪm
+sand|🏖️|沙||sænd
+sandwich|🥪|三明治|sand·wich|ˈsænwɪdʒ
+sang|🎤|唱（過去式）||sæŋ
+sap|🌳|樹液||sæp
+sat|🪑|坐（過去式）||sæt
+sauce|🍅|醬汁||sɔːs
+save|💰|節省；拯救||seɪv
+saw|🪚|鋸子；看見（過去式）||sɔː
+sax|🎷|薩克斯風||sæks
+say|🗣️|說||seɪ
+sea|🌊|海||siː
+seal|🦭|海豹||siːl
+see|👀|看見||siː
+seed|🌱|種子||siːd
+seek|🔍|尋找||siːk
+seem|🤔|似乎||siːm
+seen|👁️|看見（過去分詞）||siːn
+seep|💧|滲出||siːp
+self|🪞|自己||self
+sell|🏪|賣||sel
+send|📤|寄送||send
+sent|📨|寄出（過去式）||sent
+serve|🍽️|服務；端上||sɜːv
+set|🧩|一套；設置||set
+seven|7️⃣|七|sev·en|ˈsevən
+sew|🧵|縫||səʊ
+sick|🤒|生病的||sɪk
+side|↔️|旁邊；側面||saɪd
+sieve|🥣|篩子||sɪv
+sigh|😮‍💨|嘆氣||saɪ
+sight|🏞️|視力；景象||saɪt
+sign|🪧|標誌；簽名||saɪn
+silk|🧣|絲綢||sɪlk
+sill|🪟|窗台||sɪl
+since|📅|自從||sɪns
+sing|🎶|唱歌||sɪŋ
+sink|🚰|水槽；下沉||sɪŋk
+sip|🥤|啜飲||sɪp
+sir|🎩|先生||sɜː
+sit|🧘|坐||sɪt
+six|6️⃣|六||sɪks
+size|📏|尺寸||saɪz
+so|👉|所以；那麼||səʊ
+soak|🛁|浸泡||səʊk
+soap|🧼|肥皂||səʊp
+soar|🦅|高飛||sɔː
+sock|🧦|襪子||sɒk
+sod|🟩|草皮||sɒd
+soft|🧸|柔軟的||sɒft
+soil|🪴|泥土||sɔɪl
+some|🍪|一些||sʌm
+son|👦|兒子||sʌn
+song|🎵|歌曲||sɒŋ
+soon|⏰|很快||suːn
+soot|⚫|煤煙||sʊt
+sore|🤕|疼痛的||sɔː
+sort|🗂️|分類||sɔːt
+soul|💫|靈魂||səʊl
+sound|🔊|聲音||saʊnd
+soup|🍲|湯||suːp
+sour|🍋|酸的||ˈsaʊə
+south|🧭|南方||saʊθ
+sow|🌾|播種||səʊ
+sub|🥖|潛艇堡；替補||sʌb
+such|😲|這樣的||sʌtʃ
+sue|⚖️|控告||suː
+suit|👔|西裝||suːt
+sum|➕|總和||sʌm
+sun|☀️|太陽||sʌn
+surf|🏄|衝浪||sɜːf`,
+"Final Position":`boss|👨‍💼|老闆||bɒs
+bus|🚌|巴士||bʌs
+circus|🎪|馬戲團|cir·cus|ˈsɜːkəs
+gas|⛽|瓦斯；汽油||ɡæs
+kiss|💋|親吻||kɪs
+less|➖|較少||les
+loss|😢|損失||lɒs
+mess|🌪️|雜亂||mes
+miss|😔|想念；錯過||mɪs
+moss|🌿|苔蘚||mɒs
+octopus|🐙|章魚|oc·to·pus|ˈɒktəpəs
+pass|🏈|傳遞；通過||pɑːs
+plus|➕|加上||plʌs
+this|👇|這個||ðɪs
+toss|🤾|拋||tɒs
+us|👫|我們||ʌs
+yes|✅|是||jes`,
+"Other Spellings (c = /s/)":`ceiling|🏠|天花板|ceil·ing|ˈsiːlɪŋ
+celery|🥬|芹菜|cel·er·y|ˈseləri
+cell|🔬|細胞||sel
+cellar|🍷|地窖|cel·lar|ˈselə
+cement|🧱|水泥|ce·ment|sɪˈment
+cent|🪙|分（錢）||sent
+center|🎯|中心|cen·ter|ˈsentə
+cereal|🥣|穀物早餐|ce·re·al|ˈsɪəriəl
+cigar|🚫|雪茄|ci·gar|sɪˈɡɑː
+cinch|✌️|輕而易舉的事||sɪntʃ
+cinder|🔥|煤渣|cin·der|ˈsɪndə
+circle|⭕|圓圈|cir·cle|ˈsɜːkl
+citizen|🧑‍🤝‍🧑|公民|cit·i·zen|ˈsɪtɪzn
+city|🏙️|城市|cit·y|ˈsɪti
+ace|🃏|王牌；A||eɪs
+advice|💡|建議|ad·vice|ədˈvaɪs
+Alice|👧|愛麗絲（人名）|Al·ice|ˈælɪs
+bounce|⚽|彈跳||baʊns
+brace|🦷|牙套；支撐||breɪs
+Bruce|🧔|布魯斯（人名）||bruːs
+chance|🎲|機會||tʃɑːns
+choice|🤷|選擇||tʃɔɪs
+concert|🎻|音樂會|con·cert|ˈkɒnsət
+dance|💃|跳舞||dɑːns
+face|😀|臉||feɪs
+fancy|🎀|花俏的|fan·cy|ˈfænsi
+fence|🚧|籬笆||fens
+force|💪|力量||fɔːs
+glance|🙄|瞥一眼||ɡlɑːns
+grace|🩰|優雅||ɡreɪs
+groceries|🛒|雜貨|gro·cer·ies|ˈɡrəʊsəriz
+ice|🧊|冰||aɪs
+lace|👟|鞋帶；蕾絲||leɪs
+mercy|🤲|憐憫|mer·cy|ˈmɜːsi
+mice|🐭|老鼠（複數）||maɪs
+mince|🥩|絞肉||mɪns
+notice|📢|注意；告示|no·tice|ˈnəʊtɪs
+office|🏢|辦公室|of·fice|ˈɒfɪs
+officer|👮|警官；軍官|of·fi·cer|ˈɒfɪsə
+ounce|⚖️|盎司||aʊns
+pace|🚶|步伐||peɪs
+peace|☮️|和平||piːs
+pencil|✏️|鉛筆|pen·cil|ˈpensl
+place|📍|地方||pleɪs
+pounce|🐈|撲上||paʊns
+prince|🤴|王子||prɪns
+race|🏁|賽跑||reɪs
+rice|🍚|米飯||raɪs
+slice|🍕|片；切片||slaɪs
+space|🚀|太空||speɪs
+spruce|🌲|雲杉||spruːs
+trace|🔎|痕跡；描摹||treɪs
+truce|🕊️|休戰||truːs
+twice|2️⃣|兩次||twaɪs
+voice|🗣️|嗓音||vɔɪs`};
+const hl=w=>w.replace(/c(?=[eiy])|ss|s(?!h)/gi,m=>"<b>"+m+"</b>");
+let h="";
+for(const[t,v]of Object.entries(D)){
+ h+=`<h2>${t}</h2><div class="g">`;
+ for(const l of v.split("\n")){
+  const[w,e,z,y,i]=l.split("|");
+  const n=y?y.split("·").length:1;
+  h+=`<div class="c" data-w="${w}" tabindex="0" role="button" aria-label="Hear ${w}"><div class="k">🔊</div><div class="p">${e}</div><div class="w">${hl(w)}</div><div class="z">${z}</div><div class="s">${y||w} · ${n} syllable${n>1?"s":""}</div><div class="i">/${i}/</div></div>`;
+ }
+ h+="</div>";
+}
+const app=document.getElementById("app");app.innerHTML=h;
+let V=null;
+const pick=()=>{const a=speechSynthesis.getVoices();V=a.find(v=>/en[-_]GB/i.test(v.lang))||a.find(v=>/^en/i.test(v.lang))||null};
+try{pick();speechSynthesis.onvoiceschanged=pick}catch(e){}
+function say(c){
+ try{
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(c.dataset.w);
+  u.lang="en-GB";u.rate=.7;if(V)u.voice=V;
+  document.querySelectorAll(".c.on").forEach(x=>x.classList.remove("on"));
+  c.classList.add("on");
+  const off=()=>c.classList.remove("on");
+  u.onend=off;u.onerror=off;setTimeout(off,2500);
+  speechSynthesis.speak(u);
+ }catch(e){}
+}
+app.addEventListener("click",e=>{const c=e.target.closest(".c");if(c)say(c)});
+app.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const c=e.target.closest(".c");if(c){e.preventDefault();say(c)}}});
+</script>
+</body>
+</html>
