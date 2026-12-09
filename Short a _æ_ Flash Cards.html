@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Short a /æ/ Flash Cards</title>
+<style>
+:root{--bg:#fffaf0;--card:#fff;--ink:#2b2540;--mut:#6b6580;--acc:#e8590c;--line:#eadfcb;--chip:#fff1d6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1830;--card:#27233f;--ink:#f1edff;--mut:#a9a2c4;--acc:#ffa94d;--line:#3a3560;--chip:#332e57}}
+:root[data-theme="dark"]{--bg:#1b1830;--card:#27233f;--ink:#f1edff;--mut:#a9a2c4;--acc:#ffa94d;--line:#3a3560;--chip:#332e57}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,"PingFang TC","Hiragino Sans","Noto Sans TC",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:16px}
+h1{font-size:24px;margin:4px 0}h2{font-size:20px;margin:28px 0 8px}
+.note{color:var(--mut);font-size:14px;margin:4px 0 12px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+button{font:inherit;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer}
+button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;cursor:pointer;user-select:none}
+.em{font-size:54px;line-height:1.1}
+.w{font-size:34px;font-weight:800;margin:2px 0}.w b{color:var(--acc)}
+.ipa{font-size:18px}.zh{font-size:19px;font-weight:600;margin:2px 0}
+.sy,.gb{font-size:12px;color:var(--mut)}
+.quiz .card:not(.open) .ans{visibility:hidden}
+ol{padding-left:0;list-style:none;counter-reset:n}
+li{counter-increment:n;display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:6px 0;font-size:18px}
+li::before{content:counter(n);font-weight:700;color:var(--acc);min-width:1.5em}
+@media print{.bar,.sent{display:none}.card{break-inside:avoid}.grid{grid-template-columns:repeat(4,1fr)}}
+</style></head><body><main>
+<h1>🅰️ Short a /æ/ Flash Cards</h1>
+<p class="note">Tap a card to hear it (British voice, if your device has one). Orange letters = the “a” word family. Every word has 1 syllable.<br>
+Words marked 🇬🇧 are often said with a long /ɑː/ in British English (e.g. bath, fast). For short-a practice, teach /æ/ first.</p>
+<div class="bar" id="chips"></div>
+<div class="bar"><button id="quizBtn">🙈 Quiz mode: hide answers</button></div>
+<div class="grid" id="grid"></div>
+<h2 class="sent">Practice sentences · tap 🔊</h2>
+<ol class="sent" id="sent"></ol>
+</main>
+<script>
+const D=`cab 計程車 🚕,dab 輕拍 👆,jab 戳 🥊,lab 實驗室 🔬,nab 逮住 🕵️,tab 標籤 📑,blab 說漏嘴 🤫,crab 螃蟹 🦀,drab 灰暗單調 🌫️,flab 鬆軟肥肉 🥓,grab 抓住 ✊,scab 結痂 🩹,slab 厚石板 🪨,stab 刺 📍,bad 壞的 👎,dad 爸爸 👨,fad 一時風潮 🕺,had 有(過去式) 🙋,lad 小夥子 👦,mad 生氣 😠,pad 墊子 📒,sad 難過 😢,tad 一點點 🤏,brad 小釘子 🔩,clad 穿著 👕,glad 高興 😊,bag 袋子 👜,gag 搞笑把戲 🤡,lag 落後 🐢,nag 嘮叨 🗯️,rag 抹布 🧽,sag 下垂 📉,tag 標籤 🏷️,wag 搖尾巴 🐶,jag 鋸齒 🪚,brag 吹牛 📢,crag 峭壁 ⛰️,drag 拖 🧲,flag 旗子 🚩,shag 長毛 🐑,stag 公鹿 🦌,snag 勾破 🪝,dam 水壩 🏞️,ham 火腿 🍖,jam 果醬 🍓,ram 公羊 🐏,Sam 山姆 🧒,yam 山芋 🍠,sham 假的 🃏,slam 砰地關上 🚪,swam 游泳(過去式) 🏊,clam 蛤蜊 🦪,gram 公克 ⚖️,cram 塞滿 🎒,ban 禁止 🚫,can 罐頭 🥫,fan 風扇 🌀,man 男人 🧔,pan 平底鍋 🍳,ran 跑(過去式) 🏃,tan 古銅色 🌞,van 廂型車 🚐,clan 家族 👪,plan 計劃 📋,scan 掃描 📠,span 跨度 📏,than 比 🆚,bran 麩皮 🌾,cap 帽子 🧢,gap 縫隙 🕳️,lap 大腿上 🧎,map 地圖 🗺️,nap 小睡 😴,rap 饒舌 🎧,sap 樹汁 🌳,tap 水龍頭 🚰,zap 電擊 🔌,yap 汪汪叫 🐕,clap 拍手 👏,slap 拍打 🖐️,snap 啪地折斷 💥,strap 帶子 🪢,trap 陷阱 🪤,wrap 包起來 🎁,scrap 碎片 📄,bat 蝙蝠 🦇,cat 貓 🐱,fat 胖 🐷,hat 帽子 🎩,mat 墊子 🧘,pat 輕拍 🐾,rat 老鼠 🐀,sat 坐(過去式) 🪑,vat 大桶 🛢️,chat 聊天 💬,flat 平的 ➖,slat 細木條 🪟,that 那個 👉,spat 吵嘴 😤,tax 稅 💰,wax 蠟 🕯️,max 最大 🔝,lax 鬆散 😪,batch 一批 📦,catch 接住 🤾,hatch 孵化 🐣,match 火柴 🔥,snatch 搶走 💨,back 背 🔙,hack 劈 🪓,jack 千斤頂 🔧,lack 缺少 ❌,pack 打包 🧳,rack 架子 🗄️,sack 麻袋 🛍️,tack 圖釘 📌,knack 竅門 🎯,snack 點心 🍪,black 黑色 ⚫,clack 喀嗒聲 🔊,crack 裂開 🥚,shack 小木屋 🛖,slack 鬆的 🧵,stack 一疊 📚,track 軌道 🛤️,whack 重重打 🏏,bash 猛擊 👊,cash 現金 💵,dash 衝刺 🏃,lash 睫毛 👁️,mash 搗碎 🥔,rash 疹子 🔴,sash 腰帶 🎀,clash 衝突 ⚔️,flash 閃光 📸,smash 打碎 🔨,trash 垃圾 🗑️,slash 砍 ✂️,bath 洗澡 🛁,math 數學 ➗,path 小路 🚶,camp 露營 ⛺,damp 潮濕 💧,lamp 檯燈 💡,ramp 斜坡 📐,vamp 即興伴奏 🎹,champ 冠軍 🏆,clamp 夾子 🧷,cramp 抽筋 😖,scamp 小淘氣 😜,stamp 郵票 📮,band 樂隊 🎸,hand 手 ✋,land 陸地 🏝️,sand 沙子 🏖️,brand 品牌 🔖,stand 站立 🧍,gland 腺體 🧬,bland 平淡無味 🥣,grand 宏偉 🏰,bang 砰 🎆,hang 掛 🧥,fang 尖牙 🦷,pang 一陣刺痛 😣,clang 噹啷聲 🔔,slang 俚語 🗨️,rang 響(過去式) 📞,sang 唱(過去式) 🎤,bank 銀行 🏦,sank 沉(過去式) ⚓,tank 水箱 🪣,hank 一束紗 🧶,blank 空白 ⬜,drank 喝(過去式) 🥤,prank 惡作劇 🤪,spank 打屁股 🙅,thank 謝謝 🙏,ant 螞蟻 🐜,pant 喘氣 🥵,rant 發怒大吼 😡,chant 吟唱 🎶,plant 植物 🌱,slant 傾斜 ↗️,grant 授予 🏅,fact 事實 ✅,pact 協定 🤝,tact 圓融得體 🕊️,tract 一片土地 🌾,act 表演 🎭,daft 傻氣 🥴,waft 飄送 🌬️,draft 草稿 📝,graft 嫁接 🌿,shaft 柄 🪵,raft 木筏 🛶,craft 手工藝 🎨,mask 面具 😷,task 任務 📋,gasp 倒抽一口氣 😮,rasp 刺耳聲 🪚,cast 投擲 🎣,fast 快 ⚡,last 最後 🏁,mast 桅杆 ⛵,past 過去 ⏪,vast 廣闊 🌌,blast 爆炸 🚀,mass 一大堆 🗻,pass 傳球 🏈,class 班級 🏫,glass 玻璃杯 🥛,brass 黃銅 🎺,grass 草 🍀,jazz 爵士樂 🎷`;
+const BATH=new Set('bath path class glass grass brass pass gasp rasp mask task cast fast last mast past vast blast draft graft shaft raft craft daft waft plant chant slant grant'.split(' '));
+const O={ch:'tʃ',sh:'ʃ',th:'θ',kn:'n',wh:'w',wr:'r',c:'k',j:'dʒ',y:'j'};
+const cards=D.split(',').map(s=>{
+  const[w,zh,e]=s.split(' '),l=w.toLowerCase(),i=l.indexOf('a'),ri=l.slice(i);
+  let o=l.slice(0,i).replace(/ch|sh|th|kn|wh|wr|c|j|y/g,m=>O[m]);
+  if(l=='than'||l=='that')o=o.replace('θ','ð');
+  const c=ri.slice(1).replace('tch','tʃ').replace('ck','k').replace('c','k').replace('sh','ʃ').replace('th','θ').replace('ng','ŋ').replace('nk','ŋk').replace('x','ks').replace('zz','z').replace('ss','s');
+  const ip='/'+o+'æ'+c+'/';
+  return{w,zh,e,on:w.slice(0,i),ri:w.slice(i),r:ri,ip,gb:BATH.has(l)?ip.replace('æ','ɑː'):''};
+});
+const rimes=[...new Set(cards.map(c=>c.r))];
+const grid=document.getElementById('grid'),chips=document.getElementById('chips');
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.8;speechSynthesis.speak(u)}catch(e){}}
+function show(r){
+  grid.innerHTML=cards.filter(c=>!r||c.r==r).map(c=>`<div class="card" data-w="${c.w}"><div class="em">${c.e}</div><div class="w">${c.on}<b>${c.ri}</b></div><div class="ans"><div class="ipa">${c.ip}</div><div class="zh">${c.zh}</div><div class="sy">1 syllable · 1 音節</div>${c.gb?`<div class="gb">🇬🇧 ${c.gb}</div>`:''}</div></div>`).join('');
+  [...chips.children].forEach(b=>b.classList.toggle('on',b.dataset.r==(r||'')));
+}
+chips.innerHTML=`<button data-r="">All (${cards.length})</button>`+rimes.map(r=>`<button data-r="${r}">-${r}</button>`).join('');
+chips.onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.r)};
+grid.onclick=e=>{const c=e.target.closest('.card');if(c){c.classList.add('open');say(c.dataset.w)}};
+document.getElementById('quizBtn').onclick=e=>{const q=document.body.classList.toggle('quiz');e.target.classList.toggle('on',q);e.target.textContent=q?'👀 Show answers':'🙈 Quiz mode: hide answers';grid.querySelectorAll('.open').forEach(c=>c.classList.remove('open'))};
+const S=['Sam sat on the mat with his cat.','Dad had a bag of jam in the van.','The rat ran fast up the ramp.','Max can pack a hat in his sack.','A bat sat on the lamp in the camp.','Pat has a map on his lap.','The man sang with the band on the sand.','Jack had to dash back to the cab.','Pam sat in the bath and had a nap.','The ant ran on the damp path.','Dan can hang his cap on the rack.','Sam sank his hand in the sand bank.','Dad had to pass the gas tank.','The lad had cash in his tan bag.','Max did his math task fast.'];
+document.getElementById('sent').innerHTML=S.map(s=>`<li><button data-s="${s}">🔊</button>${s}</li>`).join('');
+document.getElementById('sent').onclick=e=>{const b=e.target.closest('button');if(b)say(b.dataset.s)};
+show('');
+</script></body></html>
